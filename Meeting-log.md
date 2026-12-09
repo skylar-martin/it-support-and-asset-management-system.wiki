@@ -1,169 +1,325 @@
-Meeting Date
+**Meeting Date**
+
 September 10, 2026
-Duration
+
+**Duration**
+
 1 hour
-Absent
+
+**Absent**
+
 None
-Meeting Summary
-- What have you done?
+
+**Meeting Summary**
+
+_- What have you done?_
+
 We discussed our project proposal.
-- What are you working on?
+
+_- What are you working on?_
+
 We are working on the project proposal write up and presentation.
-- What do you plan to do next?
+
+_- What do you plan to do next?_
+
 We are preparing the team project proposal presentation.
 
-Meeting Date
+----
+**Meeting Date**
+
 September 14, 2026
-Duration
+
+**Duration**
+
 5 minutes
-Absent
+
+**Absent**
+
 None
-Meeting Summary
-- What have you done?
+
+**Meeting Summary**
+
+_- What have you done?_
+
 We discussed setting up github.
-- What are you working on?
+
+_- What are you working on?_
+
 We are setting up our github currently.
-- What do you plan to do next?
+
+_- What do you plan to do next?_
+
 We are going to learn how to use gitub on our own time.
 
- Meeting Date
+----
+**Meeting Date**
+
 September 23, 2026
-Duration
+
+**Duration**
+
 5 minutes
-Absent
+
+**Absent**
+
 None
-Meeting Summary
-- What have you done?
+
+**Meeting Summary**
+
+_- What have you done?_
+
 Setting up the github.
-- What are you working on?
+
+_- What are you working on?_
+
 Talking about what was discussed during the lecture.
-- What do you plan to do next?
+
+_- What do you plan to do next?_
+
 Make the presentation slides about our IT program.
 
-Meeting Date
+----
+**Meeting Date**
+
 October 1, 2026
-Duration
+
+**Duration**
+
 55 minutes
-Absent
+
+**Absent**
+
 None
-Meeting Summary
-- What have you done?
+
+**Meeting Summary**
+
+_- What have you done?_
+
 We discussed the presentation slides.
-- What are you working on?
+
+_- What are you working on?_
+
 We are working on our presentation slides for the Friday presentation.
-- What do you plan to do next?
+
+_- What do you plan to do next?_
+
 We are going to be added to the github repository.
 
- Meeting Date
+----
+**Meeting Date**
+
 October 7, 2026
-Duration
+
+**Duration**
+
 5 minutes
-Absent
+
+**Absent**
+
 None
-Meeting Summary
-- What have you done?
+
+**Meeting Summary**
+
+_- What have you done?_
+
 The github has been set up.
-- What are you working on?
+
+_- What are you working on?_
+
 Getting meeting times down.
-- What do you plan to do next?
+
+_- What do you plan to do next?_
+
 Prepare for the class meetings on Wednesday.
 
-Meeting Date
+----
+**Meeting Date**
+
 October 14, 2026
-Duration
+
+**Duration**
+
 2 minutes
-Absent
+
+**Absent**
+
 Skylar, Collin
-Meeting Summary
-- What have you done?
+
+**Meeting Summary**
+
+_- What have you done?_
+
 The github was set up.
-- What are you working on?
+
+_- What are you working on?_
+
 Need to tell Skylar about sending in an email for the time we meet with Dr. Han.
-- What do you plan to do next?
+
+_- What do you plan to do next?_
+
 Get with my team about sending a meeting time email to Dr. Han.
 
- Meeting Date
+----
+**Meeting Date**
+
 October 21, 2026
-Duration
+
+**Duration**
+
 10 minutes
-Absent
+
+**Absent**
+
 None(?)*
-Meeting Summary
-- What have you done?
+
+**Meeting Summary**
+
+_- What have you done?_
+
 Discussed with Skylar about meeting times.
-- What are you working on?
+
+_- What are you working on?_
+
 We are working on the IT program.
-- What do you plan to do next?
+
+_- What do you plan to do next?_
+
 Work on the IT program for phase I.
+
+
 *It’s been a bit since the meeting happened so I don’t remember if there was one person absent. There might have been.
 
-Meeting Date
+----
+**Meeting Date**
+
 October 28, 2026
-Duration
+
+**Duration**
+
 10 minutes
-Absent
+
+**Absent**
+
 None
-Meeting Summary
-- What have you done?
+
+**Meeting Summary**
+
+_- What have you done?_
+
 We discussed our current project progress.
-- What are you working on?
+
+_- What are you working on?_
+
 Working on the project for phase I.
-- What do you plan to do next?
+
+_- What do you plan to do next?_
+
 Finish up the project for phase I coding.
 
- Meeting Date
+----
+**Meeting Date**
+
 November 3, 2026
-Duration
+
+**Duration**
+
 1 hour
-Absent
+
+**Absent**
+
 None
-Meeting Summary
-- What have you done?
+
+**Meeting Summary**
+
+_- What have you done?_
+
 We got the IT program.
-- What are you working on?
+
+_- What are you working on?_
+
 We worked on the phase I presentation and finishing up phase I coding.
-- What do you plan to do next?
+
+_- What do you plan to do next?_
+
 Get ready for phase II of coding.
 
-Meeting Date
+----
+**Meeting Date**
+
 November 11, 2026
-Duration
+
+**Duration**
+
 10 minutes
-Absent
+
+**Absent**
+
 Skylar, Collin
-Meeting Summary
-- What have you done?
+
+**Meeting Summary**
+
+_- What have you done?_
+
 We have finished phase I of the project.
-- What are you working on?
+
+_- What are you working on?_
+
 We are working on phase II of the project.
-- What do you plan to do next?
+
+_- What do you plan to do next?_
+
 We are going to continue to work on phase II.
 
- 
-Meeting Date
+----
+**Meeting Date**
+
 November 18, 2026
-Duration
+
+**Duration**
+
 10 minutes
-Absent
+
+**Absent**
+
 None
-Meeting Summary
-- What have you done?
+
+**Meeting Summary**
+
+_- What have you done?_
+
 We discussed current project progress.
-- What are you working on?
+
+_- What are you working on?_
+
 We are working on phase II.
-- What do you plan to do next?
+
+_- What do you plan to do next?_
+
 Continue working on phase II.
 
-Meeting Date
+----
+**Meeting Date**
+
 December 3, 2026
-Duration
+
+**Duration**
+
 30 minutes
-Absent
+
+**Absent**
+
 None
-Meeting Summary
-- What have you done?
+
+**Meeting Summary**
+
+_- What have you done?_
+
 We discussed state of project.
-- What are you working on?
+
+_- What are you working on?_
+
 We are finishing up phase II and slides.
-- What do you plan to do next?
+
+_- What do you plan to do next?_
+
 Prepare for phase II presentations and demo.
